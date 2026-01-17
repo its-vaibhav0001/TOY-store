@@ -322,16 +322,10 @@ metadata:
   test_sequence: 1
 
 test_plan:
-  current_focus:
-    - "Homepage Hero Section"
-    - "Navigation Component"
-    - "Shop Page"
-    - "Product Detail Page"
-    - "Product Card Component"
-    - "Toast Notifications"
+  current_focus: []
   stuck_tasks: []
-  test_all: true
-  test_priority: "high_first"
+  test_all: false
+  test_priority: "completed"
 
 agent_communication:
   - agent: "testing"
