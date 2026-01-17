@@ -101,3 +101,196 @@
 #====================================================================================================
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
+
+user_problem_statement: "Test the luxury soft toy store website functionality including homepage, navigation, shop page, product pages, and interactions"
+
+frontend:
+  - task: "Homepage Hero Section"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/Hero.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test hero section with title 'Comfort That Feels Like Home', hero image, and CTA buttons"
+
+  - task: "Navigation Component"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/Navigation.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test navigation between pages, cart icon showing 0 items, and mobile menu toggle"
+
+  - task: "Brand Story Section"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/BrandStory.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test brand story section with stats (10+ Years, 50k+ Customers, 4.9 Rating)"
+
+  - task: "Featured Products Section"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/FeaturedProducts.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test featured products section displays 4 product cards"
+
+  - task: "Horizontal Scroll Section"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/HorizontalScroll.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test horizontal scroll section with 4 feature cards"
+
+  - task: "CTA Section"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/CTASection.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test CTA section with benefits (Free Shipping, 30 Days, 24/7 Support)"
+
+  - task: "Footer Component"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/Footer.jsx"
+    stuck_count: 0
+    priority: "low"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to verify footer is present and functional"
+
+  - task: "Shop Page"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/ShopPage.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test shop page with 'Our Collection' title and 8 products in grid"
+
+  - task: "Product Grid Component"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/ProductGrid.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test product grid displays all 8 products with proper card layout"
+
+  - task: "Product Card Component"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/ProductCard.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test product cards show image, name, rating, price, Add button, and hover effects"
+
+  - task: "Product Detail Page"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/ProductPage.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test product page with name, price, rating, description, size selection, quantity controls, Add to Cart, and wishlist buttons"
+
+  - task: "Toast Notifications"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/ProductCard.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test toast notifications for add to cart and wishlist actions"
+
+  - task: "GSAP Animations"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/HomePage.jsx"
+    stuck_count: 0
+    priority: "low"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to verify GSAP animations are working (smooth fade-ins on scroll)"
+
+backend:
+  - task: "Backend API Connection"
+    implemented: true
+    working: "NA"
+    file: "/app/backend/server.py"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to test backend API connection from frontend"
+
+metadata:
+  created_by: "testing_agent"
+  version: "1.0"
+  test_sequence: 1
+
+test_plan:
+  current_focus:
+    - "Homepage Hero Section"
+    - "Navigation Component"
+    - "Shop Page"
+    - "Product Detail Page"
+    - "Product Card Component"
+    - "Toast Notifications"
+  stuck_tasks: []
+  test_all: true
+  test_priority: "high_first"
+
+agent_communication:
+  - agent: "testing"
+    message: "Starting comprehensive testing of luxury soft toy store website. Will test all major functionality including homepage sections, navigation, shop page, product pages, and user interactions."
